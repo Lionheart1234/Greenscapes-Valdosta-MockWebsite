@@ -191,7 +191,7 @@ a {
   left: 0;
   width: 100%;
   height: 100%;
-  background: url('public/hero_lawn.png') center/cover no-repeat;
+  background: url('hero_lawn.png') center/cover no-repeat;
   z-index: -2;
   transform: scale(1.05);
   animation: bg-pan 20s infinite alternate;
@@ -463,6 +463,23 @@ footer {
 .social-link:hover {
   background: #1877F2;
   transform: translateY(-3px);
+}
+
+.scroll-top-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.btn-scroll-top {
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  color: var(--white);
+}
+
+.btn-scroll-top:hover {
+  background: var(--white);
+  color: var(--primary);
+  border-color: var(--white);
 }
 
 .footer-bottom {
